@@ -15,50 +15,60 @@
         <h2>Formularios de registro- Mi Web</h2>
         <form action="method"="get">
             <p>
-                <label for="name">Nombre: </label>
-                <input type="text" name="nombre" id="name">
+                <label for="name">Nombre: </label> 
+                <input type="text" name="nombre" id="name" maxlength="50">
             </p>
             <p>
                 <label for="name">Apellidos: </label>
-                <input type="text" name="apellidos" id="name">
+                <input type="text" name="apellidos" id="name" maxlength="50">
             </p>
 
             <p>
             sexo: <br>
-             <input type="radio" name="sexo" value="h" id="man"
-             <label for="man">Hombre</label>
+             <input type="radio" name="sexo" value="h" id="man">
+             <label for="man">Hombre</label><br>
+             <input type="radio" name="sexo" value="m" id="woman">
+             <label for="woman">Mujer</label><br>
             </p>
-            <p>
-             <input type="radio" name="sexo" value="m" id="woman"
-             <label for="woman">Mujer</label>
-            </p>
+        
             <p>
                 <label for="email">Email:</label>
-                <input type="email" name="email" id="email"
+                <input type="email" name="email" id="email">
             </p>
 
             <p>
-                <input type="checkbox" name="news" id="news"
+                <input type="checkbox" name="news" id="news">
                 <label for="privacy">He leido y acepto la política de privacidad</labeSl>
             </p>
 
             <p>
-                <button>Enviar</button>
-            </p>
-
-
-            <p>
                 <label for="Poblacion">Población</label>
                 <select name="Poblacion" id="poblacion">
-                    
-                    
-        
-                    
-                    
+                    <option value="">-</option>
+                    <option value="">Alicante</option>
+                    <option value="">Madrid</option>
+                    <option value="">Málaga</option>
+                    <option value="">Sevilla</option>
                 
-
                 </select>
+            </p>
 
+            <p>
+                <label for="descripción">Descripción</label><br>
+                <textarea name="descripción" id="descripción" cols="30" rows="5"
+                placeholder="Escribe aquí el contenido de tu consulta"></textarea>
+
+            </p>
+            <p>
+                <input type="checkbox" name="news" id="news" checked>
+                <label for="news">Deseo recibir información sobre novedades y ofertas</label>
+            </p>
+             <p>
+                <input type="checkbox" name="news" id="news" required>
+                <label for="privacy">He leido y acepto la política de privacidad</labeSl>
+            </p>
+              <p>
+                <button>Enviar</button>
             </p>
 
         </form>
